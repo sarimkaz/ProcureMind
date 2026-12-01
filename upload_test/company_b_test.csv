@@ -1,0 +1,4 @@
+supplier_id,country_code,industry,tier,annual_spend_usd,delay_rate,defect_rate,capacity_utilization,quality_score,compliance_score
+COMP-B-001,US,Manufacturing,1,1200000,0.05,0.02,0.85,0.92,0.95
+COMP-B-002,TW,Electronics,2,850000,0.15,0.08,0.92,0.75,0.80
+COMP-B-003,DE,Automotive,1,2500000,0.02,0.01,0.70,0.98,0.99

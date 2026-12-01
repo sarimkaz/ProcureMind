@@ -1,0 +1,6 @@
+pandas
+numpy
+scipy
+faker
+tqdm
+psycopg2-binary

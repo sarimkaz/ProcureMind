@@ -1,0 +1,13 @@
+## 🔄 Switching Between Append vs. Full Clean Slate Analysis
+
+By default, bulk CSV uploads (`POST /api/risk/upload-csv`) append new suppliers to the existing portfolio baseline. 
+
+If you want the dashboard to analyze **only** the newly uploaded CSV data as a completely isolated dataset, you can clear the database tables prior to processing the upload.
+
+### Clean Slate Mode (Wipe & Replace)
+
+In `backend/src/routes/risk.routes.js`, locate the `POST /api/risk/upload-csv` handler and add the `TRUNCATE` query right before the CSV row processing loop:
+
+```javascript
+// Add this right before: for (const row of results)
+await dbQuery(`TRUNCATE TABLE supplier_risk_scores, suppliers CASCADE;`);

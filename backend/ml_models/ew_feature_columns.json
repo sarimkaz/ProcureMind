@@ -1,0 +1,16 @@
+[
+  "delay_rate_trend_slope",
+  "defect_rate_trend_slope",
+  "perf_score_trend_slope",
+  "consecutive_high_delay_months",
+  "delay_rate_3m_avg",
+  "delay_rate_6m_avg",
+  "defect_rate_3m_avg",
+  "delay_rate_mom_delta",
+  "defect_rate_mom_delta",
+  "capacity_utilization_3m_avg",
+  "anomaly_score_normalized",
+  "country_risk_score",
+  "tier_encoded",
+  "composite_performance_score_3m_avg"
+]

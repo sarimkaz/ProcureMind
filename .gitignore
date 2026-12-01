@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build/cache
+dist/
+build/
+.cache/
+coverage/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Local audit files
+folder_structure.txt
+project_audit.txt
