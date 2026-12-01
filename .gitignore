@@ -29,3 +29,11 @@ coverage/
 # Local audit files
 folder_structure.txt
 project_audit.txt
+# Uploaded user CSVs (multer temp/upload folder)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Windows & Log files
+Thumbs.db
+*.log
+npm-debug.log*
