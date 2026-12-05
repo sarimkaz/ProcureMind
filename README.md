@@ -609,20 +609,6 @@ Please report your own measured numbers rather than expected ranges.
 
 ---
 
-## 22. Known Limitations
-
-Stated plainly, because they matter more than the features:
-
-1. **Synthetic data.** The pipeline is real; the records are generated. Model scores reflect recovery of a rule-derived label, not real-world forecasting skill. Real data would need a real outcome label.
-2. **90-day failure probability** is a scaled heuristic of the 30-day figure, not a separately trained model.
-3. **Static batch scores.** The portfolio table updates only when the batch scoring cell is re-run; live re-scoring covers individual suppliers or scenarios.
-4. **Simulation inputs.** Scenarios perturb point-in-time features. Rolling and trend features are not recomputed, and a few preset modifiers (`lead_time_variance_add`, `price_variance_pct_add`) do not map to model inputs.
-5. **Copilot routing is regex-based.** The `simulation` and `recommendation` intents currently fall back to portfolio context rather than retrieving simulation or alternative data.
-6. **Process-spawn latency.** Each on-demand score loads models in a fresh Python process.
-7. **No automated test suite** beyond the integration scripts.
-8. **Seeded demo values** are curated for narrative (see section 19).
-
----
 
 ## 23. Roadmap
 
